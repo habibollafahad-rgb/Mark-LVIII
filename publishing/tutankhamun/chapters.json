@@ -1,0 +1,45 @@
+{
+  "_comment": "Verified chapter marks for the Tutankhamun documentary. Each mark is placed 0.1-1.0s AFTER a cue begins (ceil of the cue start), so the new sentence has already started and YouTube's timestamp rounds down onto it. Rules checked: first timestamp 00:00, >=3 entries, ascending, every chapter >=10s, ASCII digits. Verify with check_chapters.py.",
+  "verified_on": "2026-12-13",
+  "rules_checked": {
+    "first_timestamp_zero": true,
+    "min_entries": 3,
+    "each_chapter_min_seconds": 10,
+    "ascii_digits": true,
+    "on_sentence_boundary": true
+  },
+  "bn": {
+    "file": "tutankhamun_documentary_bn_archive.mp4",
+    "duration_seconds": 293.766,
+    "subtitle_first_cue_seconds": 5.4,
+    "subtitle_last_cue_end_seconds": 284.56,
+    "chapters": [
+      { "start": "00:00", "seconds": 0,   "title": "হুক — রাজাদের উপত্যকা", "cue": 1,  "cue_start": 5.4 },
+      { "start": "00:27", "seconds": 27,  "title": "কিশোর ফারাও",           "cue": 4,  "cue_start": 26.5 },
+      { "start": "00:46", "seconds": 46,  "title": "লুট, চুরি ও বিস্মৃতি",  "cue": 6,  "cue_start": 45.76 },
+      { "start": "01:20", "seconds": 80,  "title": "কার্টারের জেদ",         "cue": 11, "cue_start": 79.3 },
+      { "start": "01:57", "seconds": 117, "title": "চার নভেম্বর, ১৯২২",    "cue": 14, "cue_start": 116.6 },
+      { "start": "02:29", "seconds": 149, "title": "মোমবাতির আলোয়",        "cue": 17, "cue_start": 148.62 },
+      { "start": "03:03", "seconds": 183, "title": "সমাধিকক্ষ ও \"অভিশাপ\"", "cue": 21, "cue_start": 182.24 },
+      { "start": "03:48", "seconds": 228, "title": "আধুনিক গবেষণা",         "cue": 25, "cue_start": 227.54 },
+      { "start": "04:24", "seconds": 264, "title": "সমাপনী",                "cue": 29, "cue_start": 263.4 }
+    ]
+  },
+  "en": {
+    "file": "tutankhamun_documentary_en.mp4",
+    "duration_seconds": 276.499,
+    "subtitle_first_cue_seconds": 5.4,
+    "subtitle_last_cue_end_seconds": 263.327,
+    "chapters": [
+      { "start": "00:00", "seconds": 0,   "title": "Hook — The Valley of the Kings",    "cue": 1,  "cue_start": 5.4 },
+      { "start": "00:27", "seconds": 27,  "title": "The Boy Pharaoh",                   "cue": 4,  "cue_start": 26.06 },
+      { "start": "00:48", "seconds": 48,  "title": "Robbery and Obscurity",             "cue": 7,  "cue_start": 47.88 },
+      { "start": "01:13", "seconds": 73,  "title": "Carter's Gamble",                   "cue": 10, "cue_start": 72.74 },
+      { "start": "01:48", "seconds": 108, "title": "4 November 1922",                   "cue": 14, "cue_start": 107.36 },
+      { "start": "02:16", "seconds": 136, "title": "By Candlelight",                    "cue": 17, "cue_start": 135.54 },
+      { "start": "02:51", "seconds": 171, "title": "The Burial Chamber & \"the Curse\"", "cue": 21, "cue_start": 170.8 },
+      { "start": "03:32", "seconds": 212, "title": "Modern Science",                    "cue": 25, "cue_start": 211.58 },
+      { "start": "04:06", "seconds": 246, "title": "Epilogue",                          "cue": 29, "cue_start": 245.68 }
+    ]
+  }
+}
