@@ -13,6 +13,10 @@
 | `check_chapters.py` | টাইমস্ট্যাম্প ↔ SRT ↔ YouTube নিয়ম মিলিয়ে দেখার স্ক্রিপ্ট, কোনো নির্ভরতা নেই |
 | `source/*.srt` | দুটো ভাষার কিউ-শিট (যাচাইয়ের ভিত্তি) |
 | `source/archive_licenses.md` | ৯ দৃশ্যের লাইসেন্স লগ |
+| `build_video.py` | বাংলা টেক্সট দিয়ে ভিডিও বানানোর স্ক্রিপ্ট |
+| `video/chapter_cards_bn.mp4` | চ্যাপ্টার-কার্ড সিকোয়েন্স (১৯২০×১০৮০, ৪০ সে) |
+| `video/teaser_vertical_bn.mp4` | একই কার্ড ৯:১৬-এ (১০৮০×১৯২০, ৪০ সে) |
+| `assets/fonts/` | Noto Sans Bengali + OFL লাইসেন্স |
 
 ## দ্রুত শুরু — আপলোডের আগে ৪টি কাজ
 
@@ -48,6 +52,10 @@ python3 check_chapters.py --propose      # প্রতিটি কিউয়
 পুরোনো (v2.0) তালিকায় চালালে ৮টি ত্রুটি ধরা পড়ে — অর্থাৎ স্ক্রিপ্টটি কাজ করে। এখনকার তালিকায় চালালে দুই ভাষাতেই `ok — on cue boundaries, YouTube rules met` আসে।
 
 ভিডিও কাটাছেঁড়া করলে: `--propose` দিয়ে নতুন কিউ-শুরুর সময় দেখুন, `chapters.json`-এ বসান, তারপর আবার স্ক্রিপ্ট চালান।
+
+## ভিডিও
+
+`video/chapter_cards_bn.mp4` ও `video/teaser_vertical_bn.mp4` — দুটোই `build_video.py` দিয়ে বানানো, শব্দহীন। কী বানানো যায়, কী যায় না তার বিস্তারিত `video/README.md`-এ।
 
 ## মনে রাখতে হবে
 
